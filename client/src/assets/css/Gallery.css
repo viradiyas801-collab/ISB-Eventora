@@ -1,0 +1,155 @@
+/* ==========================
+   GALLERY SECTION
+========================== */
+
+.gallery-section{
+    background:#ffffff;
+    padding:100px 0;
+}
+
+/* Small Heading */
+
+.section-title{
+    color:#D4AF37;
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+/* Main Heading */
+
+.gallery-heading{
+    font-size:54px;
+    font-weight:700;
+    color:#0F172A;
+    font-family:"Playfair Display", serif;
+    margin-bottom:20px;
+}
+
+/* Subtitle */
+
+.gallery-subtitle{
+    max-width:720px;
+    margin:0 auto 60px;
+    color:#64748B;
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* Gallery Card */
+
+.gallery-card{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:all .35s ease;
+    height:100%;
+}
+
+.gallery-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.gallery-card img{
+    width:100%;
+    height:280px;
+    object-fit:cover;
+    display:block;
+}
+
+/* Content */
+
+.gallery-content{
+    padding:25px;
+}
+
+.gallery-content h4{
+    font-size:28px;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:15px;
+    font-family:"Playfair Display", serif;
+}
+
+.gallery-content p{
+    font-size:16px;
+    color:#64748B;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+/* Button */
+
+.gallery-btn{
+    border:none;
+    background:#D4AF37;
+    color:#fff;
+    padding:12px 28px;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+    text-decoration:none;
+    display:inline-block;
+}
+
+.gallery-btn:hover{
+    background:#0F172A;
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.gallery-heading{
+    font-size:42px;
+}
+
+.gallery-subtitle{
+    font-size:18px;
+}
+
+.gallery-card img{
+    height:240px;
+}
+
+.gallery-content h4{
+    font-size:24px;
+}
+
+}
+
+@media(max-width:576px){
+
+.gallery-section{
+    padding:70px 0;
+}
+
+.gallery-heading{
+    font-size:34px;
+}
+
+.gallery-subtitle{
+    font-size:16px;
+}
+
+.gallery-card img{
+    height:220px;
+}
+
+.gallery-content{
+    padding:20px;
+}
+
+.gallery-content h4{
+    font-size:22px;
+}
+
+.gallery-btn{
+    width:100%;
+}
+
+}

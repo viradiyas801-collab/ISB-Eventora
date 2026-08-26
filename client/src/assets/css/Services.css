@@ -1,0 +1,176 @@
+/* ===========================
+   SERVICES SECTION
+=========================== */
+
+.services-section{
+    background:#F8FAFC;
+    padding:100px 0;
+}
+
+/* Small Heading */
+
+.section-title{
+    color:#D4AF37;
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    margin-bottom:15px;
+}
+
+/* Main Heading */
+
+.services-heading{
+    font-size:54px;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:20px;
+    font-family:"Playfair Display", serif;
+}
+
+/* Subtitle */
+
+.services-subtitle{
+    max-width:720px;
+    margin:0 auto 60px;
+    color:#64748B;
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* ===========================
+   SERVICE CARD
+=========================== */
+
+.service-card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:45px 30px;
+    text-align:center;
+    height:100%;
+    border:1px solid #ECECEC;
+
+    transition:all .35s ease;
+
+    box-shadow:
+    0 10px 30px rgba(15,23,42,.05);
+}
+
+.service-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 25px 45px rgba(15,23,42,.12);
+}
+
+/* ===========================
+   ICON
+=========================== */
+
+.service-icon img{
+
+    width:95px;
+    height:95px;
+
+    object-fit:contain;
+
+    margin:auto;
+
+    transition:.35s;
+}
+
+.service-card:hover .service-icon img{
+
+    transform:scale(1.08);
+}
+
+/* ===========================
+   TITLE
+=========================== */
+
+.service-card h4{
+
+    font-size:30px;
+
+    font-weight:600;
+
+    color:#0F172A;
+
+    margin-bottom:18px;
+
+    font-family:"Playfair Display", serif;
+}
+
+/* ===========================
+   DESCRIPTION
+=========================== */
+
+.service-card p{
+
+    color:#64748B;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+    margin:0;
+
+    min-height:90px;
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media(max-width:991px){
+
+.services-heading{
+
+font-size:42px;
+
+}
+
+.services-subtitle{
+
+font-size:18px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.services-section{
+
+padding:70px 0;
+
+}
+
+.services-heading{
+
+font-size:36px;
+
+}
+
+.service-card{
+
+padding:35px 25px;
+
+}
+
+.service-icon img{
+
+width:80px;
+
+height:80px;
+
+}
+
+.service-card h4{
+
+font-size:26px;
+
+}
+
+}

@@ -1,0 +1,101 @@
+.hero-section{
+    height:90vh;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+}
+
+.hero-overlay{
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.45);
+
+    display:flex;
+    align-items:center;
+}
+
+.hero-overlay h1{
+    font-size:70px;
+    font-weight:700;
+    line-height:1.15;
+    color:#fff;
+    text-shadow:4px 4px 15px rgba(0,0,0,.60);
+}
+
+.hero-overlay h1 span{
+    color:#E8C15A;
+}
+
+.hero-overlay p{
+    font-size:22px;
+    color:#fff;
+    line-height:1.7;
+    max-width:520px;
+    margin-top:30px;
+    text-shadow:2px 2px 10px rgba(0,0,0,.6);
+}
+
+.hero-buttons{
+    margin-top:45px;
+}
+
+.hero-buttons .btn{
+    border-radius:40px;
+    padding:12px 30px;
+    margin-right:18px;
+    font-weight:600;
+}
+
+
+/* =========================
+   HERO BOOK NOW
+========================= */
+
+.hero-buttons .btn-primary{
+    background:#D4AF37 !important;
+    border:2px solid #D4AF37 !important;
+    color:#0F172A !important;
+}
+
+.hero-buttons .btn-primary:hover{
+    background:#c29f2f !important;
+    border-color:#c29f2f !important;
+    color:#0F172A !important;
+}
+
+
+/* =========================
+   HERO EXPLORE EVENTS
+========================= */
+
+.hero-buttons .btn-outline-light{
+    background:transparent !important;
+    border:2px solid #D4AF37 !important;
+    color:#fff !important;
+}
+
+.hero-buttons .btn-outline-light:hover{
+    background:#D4AF37 !important;
+    border-color:#D4AF37 !important;
+    color:#0F172A !important;
+}
+
+.col-lg-6{
+    color:white;
+}
+
+.hero-overlay h1{
+    text-align:left;
+}
+
+.hero-overlay p{
+    text-align:left;
+}
+
+.brand-name{
+    color:#E8C15A;
+}
+
+.hero-content{
+    padding-left:45px;
+}

@@ -1,0 +1,106 @@
+/* ==========================
+   CTA SECTION
+========================== */
+
+.cta-section{
+    padding:100px 0;
+    background:linear-gradient(135deg,#0F172A,#1E293B);
+    position: relative;
+}
+
+
+.cta-section::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:0;
+    transform:translateX(-50%);
+    width:120px;
+    height:2px;
+    background:#D4AF37;
+}
+
+.cta-box{
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.cta-box .section-title{
+    color:#D4AF37;
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.cta-box h2{
+    font-size:54px;
+    font-weight:700;
+    color:#fff;
+    font-family:"Playfair Display", serif;
+    margin-bottom:25px;
+}
+
+.cta-box p{
+    max-width:700px;
+    margin:0 auto 40px;
+    color:#CBD5E1;
+    font-size:20px;
+    line-height:1.8;
+}
+
+.cta-btn{
+    background:#D4AF37;
+    color:#0F172A;
+    border:none;
+    padding:16px 42px;
+    border-radius:50px;
+    font-size:17px;
+    font-weight:700;
+    transition:.35s;
+    cursor:pointer;
+    text-decoration: none;
+}
+
+.cta-btn:hover{
+    background:#ffffff;
+    transform:translateY(-4px);
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.cta-box h2{
+    font-size:42px;
+}
+
+.cta-box p{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:576px){
+
+.cta-section{
+    padding:70px 0;
+}
+
+.cta-box h2{
+    font-size:32px;
+}
+
+.cta-box p{
+    font-size:16px;
+}
+
+.cta-btn{
+    width:100%;
+    padding:15px;
+}
+
+}

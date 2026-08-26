@@ -1,0 +1,418 @@
+/* =================================
+   MESSAGES BOX
+================================= */
+
+.messages-box {
+    background: #ffffff;
+
+    padding: 40px;
+
+    border-radius: 25px;
+
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+
+/* =================================
+   MESSAGES HEADER
+================================= */
+
+.messages-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 30px;
+}
+
+.messages-header h2 {
+    color: #0F172A;
+
+    font-size: 30px;
+
+    font-weight: 600;
+
+    margin: 0;
+}
+
+.messages-header span {
+    color: #D4AF37;
+
+    font-size: 17px;
+
+    font-weight: 600;
+}
+
+
+/* =================================
+   TABLE WRAPPER
+================================= */
+
+.messages-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+/* =================================
+   TABLE
+================================= */
+
+.messages-table-wrapper table {
+    width: 100%;
+
+    min-width: 850px;
+
+    border-collapse: collapse;
+}
+
+
+/* =================================
+   TABLE HEADER
+================================= */
+
+.messages-table-wrapper thead {
+    background: #f8fafc;
+}
+
+.messages-table-wrapper th {
+    color: #0F172A;
+
+    font-size: 16px;
+
+    font-weight: 700;
+
+    text-align: left;
+
+    padding: 18px 24px;
+
+    white-space: nowrap;
+}
+
+
+/* =================================
+   TABLE DATA
+================================= */
+
+.messages-table-wrapper td {
+    color: #64748B;
+
+    font-size: 17px;
+
+    padding: 22px 24px;
+
+    border-bottom: 1px solid #e2e8f0;
+
+    white-space: nowrap;
+}
+
+.messages-table-wrapper tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =================================
+   MESSAGE STATUS
+================================= */
+
+.message-new {
+    color: #D4AF37;
+
+    font-weight: 600;
+}
+
+.message-read {
+    color: #16a34a;
+
+    font-weight: 600;
+}
+
+
+/* =================================
+   VIEW BUTTON
+================================= */
+
+.view-message-btn {
+    border: none;
+
+    background: #D4AF37;
+
+    color: #ffffff;
+
+    padding: 10px 24px;
+
+    border-radius: 50px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.view-message-btn:hover {
+    background: #0F172A;
+}
+
+
+/* =================================
+   RESPONSIVE
+================================= */
+
+@media (max-width: 768px) {
+
+    .messages-box {
+        padding: 25px 20px;
+    }
+
+    .messages-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+}
+
+/* =========================================
+MESSAGE VIEW MODAL
+========================================= */
+
+.message-modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.55);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 9999;
+
+    padding: 20px;
+}
+
+
+/* Modal */
+
+.message-modal {
+    width: 100%;
+    max-width: 650px;
+
+    background: #ffffff;
+
+    border-radius: 25px;
+
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.20);
+
+    overflow: hidden;
+
+    animation: messageModalOpen 0.25s ease;
+}
+
+
+@keyframes messageModalOpen {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+
+}
+
+
+/* Modal Header */
+
+.message-modal-header {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: flex-start;
+
+    padding: 28px 30px;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+
+.message-modal-header h2 {
+    margin: 0 0 5px;
+
+    color: #0F172A;
+
+    font-size: 28px;
+    font-weight: 700;
+}
+
+
+.message-modal-header p {
+    margin: 0;
+
+    color: #64748B;
+
+    font-size: 15px;
+}
+
+
+/* Close X */
+
+.message-modal-close {
+    border: none;
+
+    background: #f1f5f9;
+
+    color: #0F172A;
+
+    width: 40px;
+    height: 40px;
+
+    border-radius: 50%;
+
+    font-size: 27px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.message-modal-close:hover {
+    background: #0F172A;
+    color: #ffffff;
+}
+
+
+/* Modal Body */
+
+.message-modal-body {
+    padding: 30px;
+}
+
+
+.message-detail {
+    margin-bottom: 22px;
+}
+
+
+.message-detail:last-child {
+    margin-bottom: 0;
+}
+
+
+.message-detail span {
+    display: block;
+
+    color: #64748B;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-bottom: 7px;
+
+    text-transform: uppercase;
+}
+
+
+.message-detail strong {
+    color: #0F172A;
+
+    font-size: 17px;
+
+    font-weight: 600;
+}
+
+
+.message-detail p {
+    margin: 0;
+
+    padding: 18px;
+
+    background: #f8fafc;
+
+    border-radius: 15px;
+
+    color: #475569;
+
+    font-size: 16px;
+
+    line-height: 1.7;
+
+    white-space: pre-wrap;
+}
+
+
+/* Modal Footer */
+
+.message-modal-footer {
+    padding: 20px 30px;
+
+    border-top: 1px solid #e2e8f0;
+
+    display: flex;
+
+    justify-content: flex-end;
+}
+
+
+.message-modal-close-btn {
+    border: none;
+
+    background: #D4AF37;
+
+    color: #ffffff;
+
+    padding: 12px 28px;
+
+    border-radius: 50px;
+
+    font-size: 15px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+
+.message-modal-close-btn:hover {
+    background: #0F172A;
+}
+
+
+/* =========================================
+MODAL RESPONSIVE
+========================================= */
+
+@media (max-width: 600px) {
+
+    .message-modal-header {
+        padding: 22px;
+    }
+
+    .message-modal-header h2 {
+        font-size: 23px;
+    }
+
+    .message-modal-body {
+        padding: 22px;
+    }
+
+    .message-modal-footer {
+        padding: 18px 22px;
+    }
+
+}

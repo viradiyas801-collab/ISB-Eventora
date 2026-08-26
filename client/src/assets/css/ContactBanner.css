@@ -1,0 +1,98 @@
+/* ===========================
+   CONTACT HERO / BANNER
+=========================== */
+
+.contact-hero{
+    height:85vh;
+    min-height:500px;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+}
+
+.contact-hero-content{
+    max-width:850px;
+    margin:auto;
+    color:#fff;
+}
+
+.contact-hero-content h5{
+    color:#D4AF37;
+    font-size:18px;
+    font-weight:700;
+    letter-spacing:5px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+
+    text-shadow:0 2px 6px rgba(0,0,0,.7);
+}
+
+.contact-hero-content h1{
+    font-size:64px;
+    font-family:"Playfair Display",serif;
+    font-weight:700;
+    line-height:1.2;
+    margin-bottom:25px;
+    color:#fff;
+    text-shadow:
+        0 4px 12px rgba(0,0,0,.8),
+        0 10px 28px rgba(0,0,0,.55);
+}
+
+.contact-hero-content p{
+    max-width:760px;
+    margin:auto;
+    font-size:20px;
+    line-height:1.8;
+    color:rgba(255,255,255,.92);
+    text-shadow:0 2px 8px rgba(0,0,0,.75);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:992px){
+
+.contact-hero{
+    height:60vh;
+    min-height:450px;
+}
+
+.contact-hero-content h1{
+    font-size:50px;
+}
+
+.contact-hero-content p{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:768px){
+
+.contact-hero{
+    height:55vh;
+    min-height:380px;
+    padding:0 20px;
+}
+
+.contact-hero-content h5{
+    font-size:15px;
+    letter-spacing:4px;
+}
+
+.contact-hero-content h1{
+    font-size:38px;
+}
+
+.contact-hero-content p{
+    font-size:16px;
+    line-height:1.7;
+}
+
+}

@@ -1,0 +1,80 @@
+/* ===========================
+   CONTACT INFO
+=========================== */
+
+.contact-info-section{
+    padding:100px 0;
+    background:#F8FAFC;
+}
+
+.contact-card{
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    height:100%;
+    box-shadow:0 15px 40px rgba(15,23,42,.08);
+    transition:.35s ease;
+}
+
+.contact-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 25px 55px rgba(15,23,42,.12);
+}
+
+.contact-icon{
+    width:80px;
+    height:80px;
+    margin:0 auto 35px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.contact-icon img{
+    width:130px;
+    height:130px;
+    object-fit:contain;
+    filter: drop-shadow(0 10px 20px rgba(212,175,55,.35));
+}
+
+.contact-card h3{
+    font-size:28px;
+    font-family:"Playfair Display",serif;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:18px;
+}
+
+.contact-card p{
+    color:#64748B;
+    font-size:16px;
+    line-height:1.9;
+    margin:0;
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+.contact-info-section{
+    padding:70px 0;
+}
+
+.contact-card{
+    padding:35px 25px;
+}
+
+.contact-icon{
+    width:75px;
+    height:75px;
+    font-size:30px;
+}
+
+.contact-card h3{
+    font-size:24px;
+}
+
+}

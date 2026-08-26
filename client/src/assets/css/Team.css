@@ -1,0 +1,78 @@
+.team-section{
+    padding:100px 0;
+    background:#F8FAFC;
+}
+
+.team-heading{
+    font-size:50px;
+    font-family:"Playfair Display",serif;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:20px;
+}
+
+.team-subtitle{
+    max-width:720px;
+    margin:auto;
+    color:#64748B;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.team-card{
+    background:#fff;
+    border-radius:20px;
+    text-align:center;
+    padding:40px 30px;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.team-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.team-card img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #D4AF37;
+    margin-bottom:25px;
+}
+
+.team-card h4{
+    color:#0F172A;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.team-card span{
+    color:#D4AF37;
+    font-weight:600;
+}
+
+@media(max-width:991px){
+
+.team-heading{
+    font-size:40px;
+}
+
+}
+
+@media(max-width:576px){
+
+.team-section{
+    padding:70px 0;
+}
+
+.team-heading{
+    font-size:32px;
+}
+
+.team-subtitle{
+    font-size:16px;
+}
+
+}

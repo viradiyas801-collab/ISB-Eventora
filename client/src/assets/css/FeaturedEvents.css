@@ -1,0 +1,91 @@
+.featured-section{
+
+    padding:100px 0;
+
+    background:#F8FAFC;
+
+}
+
+.featured-heading{
+
+    font-size:52px;
+
+    font-family:"Playfair Display",serif;
+
+    font-weight:700;
+
+    color:#0F172A;
+
+}
+
+.featured-subtitle{
+
+    max-width:700px;
+
+    margin:20px auto 0;
+
+    color:#64748B;
+
+    line-height:1.8;
+
+}
+
+.featured-card{
+
+    overflow:hidden;
+
+    border-radius:20px;
+
+    background:#fff;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.featured-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 22px 45px rgba(0,0,0,.12);
+
+}
+
+.featured-card img{
+
+    width:100%;
+
+    height:320px;
+
+    object-fit:cover;
+
+}
+
+.featured-content{
+
+    padding:30px;
+
+}
+
+.featured-content span{
+
+    color:#D4AF37;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    text-transform:uppercase;
+
+}
+
+.featured-content h3{
+
+    margin-top:12px;
+
+    font-size:30px;
+
+    font-family:"Playfair Display",serif;
+
+}

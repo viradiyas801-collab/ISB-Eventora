@@ -1,0 +1,115 @@
+.process-section{
+
+    padding:100px 0;
+
+    background:#ffffff;
+
+}
+
+.process-heading{
+
+    font-size:52px;
+
+    font-family:"Playfair Display",serif;
+
+    font-weight:700;
+
+    color:#0F172A;
+
+}
+
+.process-subtitle{
+
+    max-width:700px;
+
+    margin:20px auto 0;
+
+    color:#64748B;
+
+    line-height:1.8;
+
+}
+
+.process-card{
+
+    background:#fff;
+
+    border-radius:20px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    height:100%;
+
+}
+
+.process-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.process-number{
+
+    width:70px;
+
+    height:70px;
+
+    margin:auto;
+
+    border-radius:50%;
+
+    background:#D4AF37;
+
+    color:#fff;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:26px;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+.process-card h4{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    color:#0F172A;
+
+    margin-bottom:15px;
+
+}
+
+.process-card p{
+
+    color:#64748B;
+
+    line-height:1.8;
+
+}
+
+@media(max-width:768px){
+
+.process-heading{
+
+font-size:36px;
+
+}
+
+}

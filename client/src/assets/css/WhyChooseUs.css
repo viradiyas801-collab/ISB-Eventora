@@ -1,0 +1,81 @@
+/* ===========================
+   WHY CHOOSE US
+=========================== */
+
+.why-section{
+    padding:100px 0;
+    background:#F8FAFC;
+}
+
+.why-heading{
+    font-size:52px;
+    font-family:"Playfair Display", serif;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:20px;
+}
+
+.why-subtitle{
+    max-width:720px;
+    margin:auto;
+    color:#64748B;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.why-card{
+    background:#fff;
+    padding:40px 30px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    transition:.35s;
+    height:100%;
+}
+
+.why-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.why-card i{
+    font-size:50px;
+    color:#D4AF37;
+    margin-bottom:25px;
+}
+
+.why-card h4{
+    font-size:24px;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:15px;
+}
+
+.why-card p{
+    color:#64748B;
+    line-height:1.8;
+}
+
+@media(max-width:991px){
+
+.why-heading{
+    font-size:42px;
+}
+
+}
+
+@media(max-width:576px){
+
+.why-section{
+    padding:70px 0;
+}
+
+.why-heading{
+    font-size:34px;
+}
+
+.why-subtitle{
+    font-size:16px;
+}
+
+}

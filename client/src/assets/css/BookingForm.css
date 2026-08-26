@@ -1,0 +1,157 @@
+.booking-form-section{
+    padding:100px 0;
+    background:#F8FAFC;
+}
+
+.booking-heading{
+    font-size:54px;
+    font-family:"Playfair Display",serif;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:20px;
+}
+
+.booking-subtitle{
+    max-width:700px;
+    margin:20px auto 0;
+    color:#64748B;
+    line-height:1.9;
+    font-size:17px;
+}
+
+/* Form Card */
+
+.booking-form{
+    background:#fff;
+    padding:55px;
+    border-radius:22px;
+    box-shadow:0 20px 50px rgba(15,23,42,.08);
+    transition:.35s ease;
+}
+
+.booking-form:hover{
+    box-shadow:0 28px 60px rgba(15,23,42,.12);
+}
+
+/* Inputs */
+
+.booking-form .form-control,
+.booking-form .form-select{
+
+    height:58px;
+    border-radius:12px;
+    border:1px solid #D1D5DB;
+    padding:0 18px;
+    font-size:16px;
+    color:#0F172A;
+    box-shadow:none;
+    transition:.3s;
+    background:#fff;
+}
+
+.booking-form textarea.form-control{
+
+    min-height:170px;
+    padding:18px;
+    resize:vertical;
+}
+
+/* Focus */
+
+.booking-form .form-control:focus,
+.booking-form .form-select:focus{
+
+    border-color:#D4AF37;
+    box-shadow:0 0 12px rgba(212,175,55,.22);
+}
+
+/* Placeholder */
+
+.booking-form input::placeholder,
+.booking-form textarea::placeholder{
+
+    color:#94A3B8;
+}
+
+/* Select */
+
+.booking-form select{
+    cursor:pointer;
+}
+
+/* Button */
+
+.booking-btn{
+
+    background:#D4AF37;
+    color:#fff;
+    border:none;
+    padding:16px 48px;
+    border-radius:50px;
+    font-size:17px;
+    font-weight:600;
+    letter-spacing:.4px;
+    transition:.35s;
+    box-shadow:0 10px 25px rgba(212,175,55,.35);
+}
+
+.booking-btn:hover{
+
+    background:#b89424;
+    color:#fff;
+    transform:translateY(-3px);
+    box-shadow:0 18px 35px rgba(212,175,55,.45);
+}
+
+/* Label */
+
+.booking-form label{
+
+    font-weight:600;
+    color:#0F172A;
+    margin-bottom:8px;
+}
+
+/* Responsive */
+
+@media(max-width:992px){
+
+.booking-heading{
+
+    font-size:46px;
+}
+
+.booking-form{
+
+    padding:45px;
+}
+
+}
+
+@media(max-width:768px){
+
+.booking-form-section{
+
+    padding:70px 0;
+}
+
+.booking-heading{
+
+    font-size:36px;
+}
+
+.booking-subtitle{
+
+    font-size:16px;
+}
+
+.booking-form{
+
+    padding:30px 22px;
+}
+
+.booking-btn{
+
+    width:100%;
+}
+}

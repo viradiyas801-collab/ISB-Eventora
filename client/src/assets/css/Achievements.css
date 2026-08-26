@@ -1,0 +1,97 @@
+/* ===========================
+   ACHIEVEMENTS
+=========================== */
+
+.achievement-section{
+    padding:100px 0;
+    background:#ffffff;
+}
+
+.achievement-heading{
+    font-size:52px;
+    font-family:"Playfair Display",serif;
+    font-weight:700;
+    color:#0F172A;
+    margin-bottom:20px;
+}
+
+.achievement-subtitle{
+    max-width:720px;
+    margin:auto;
+    color:#64748B;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.achievement-card{
+
+    background:#F8FAFC;
+    border-radius:20px;
+    padding:45px 25px;
+    text-align:center;
+    transition:.35s;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+    height:100%;
+}
+
+.achievement-card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.achievement-card h2{
+
+    color:#D4AF37;
+    font-size:52px;
+    font-weight:700;
+    margin-bottom:15px;
+
+}
+
+.achievement-card p{
+
+    color:#0F172A;
+    font-size:18px;
+    font-weight:600;
+
+}
+
+@media(max-width:991px){
+
+.achievement-heading{
+
+    font-size:42px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.achievement-section{
+
+    padding:70px 0;
+
+}
+
+.achievement-heading{
+
+    font-size:34px;
+
+}
+
+.achievement-subtitle{
+
+    font-size:16px;
+
+}
+
+.achievement-card h2{
+
+    font-size:42px;
+
+}
+
+}

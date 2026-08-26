@@ -1,0 +1,129 @@
+/* ===========================
+   TESTIMONIALS SECTION
+=========================== */
+
+.testimonials-section{
+    background:#F8FAFC;
+    padding:100px 0;
+}
+
+/* Heading */
+
+.testimonials-heading{
+    font-size:54px;
+    font-weight:700;
+    color:#0F172A;
+    font-family:"Playfair Display", serif;
+    margin-bottom:20px;
+}
+
+/* Subtitle */
+
+.testimonials-subtitle{
+    max-width:720px;
+    margin:0 auto 60px;
+    color:#64748B;
+    font-size:20px;
+    line-height:1.8;
+}
+
+/* Card */
+
+.testimonial-card{
+    background:#fff;
+    border-radius:20px;
+    padding:40px 30px;
+    text-align:center;
+    border:1px solid #ECECEC;
+    box-shadow:0 10px 30px rgba(15,23,42,.06);
+    transition:.35s ease;
+    height:100%;
+    min-height:420px;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+/* Image */
+
+.testimonial-card img{
+    width:90px;
+    height:90px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+    border:4px solid #D4AF37;
+}
+
+/* Stars */
+
+.stars{
+    color:#D4AF37;
+    font-size:20px;
+    letter-spacing:2px;
+    margin-bottom:20px;
+}
+
+/* Review */
+
+.testimonial-card p{
+    color:#64748B;
+    line-height:1.8;
+    font-size:17px;
+    margin-bottom:25px;
+    font-style:italic;
+}
+
+/* Name */
+
+.testimonial-card h4{
+    font-size:24px;
+    color:#0F172A;
+    font-weight:700;
+    margin-bottom:8px;
+    font-family:"Playfair Display", serif;
+}
+
+/* Role */
+
+.testimonial-card span{
+    color:#D4AF37;
+    font-size:15px;
+    font-weight:600;
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.testimonials-heading{
+    font-size:42px;
+}
+
+.testimonials-subtitle{
+    font-size:18px;
+}
+
+}
+
+@media(max-width:576px){
+
+.testimonials-section{
+    padding:70px 0;
+}
+
+.testimonials-heading{
+    font-size:34px;
+}
+
+.testimonials-subtitle{
+    font-size:16px;
+}
+
+.testimonial-card{
+    padding:35px 25px;
+}
+
+}
